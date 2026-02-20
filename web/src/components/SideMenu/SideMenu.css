@@ -1,0 +1,88 @@
+/* --- Menu Lateral (Sidebar) --- */
+
+.sidemenu {
+  width: 260px;
+  min-width: 260px;
+  max-width: 260px;
+  flex-basis: 260px;
+  flex-shrink: 0;
+  box-sizing: border-box;
+  background-color: #171717;
+  padding: 16px 12px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  color: #ececec;
+  font-size: 14px;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+/* O container de cima onde ficam quase todos os botões */
+.sidemenu-top {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  overflow-y: auto;
+}
+
+/* O container do perfil lá embaixo */
+.sidemenu-bottom {
+  margin-top: 10px;
+}
+
+/* O botão dentro do menu lateral */
+.sidemenu-button {
+  padding: 10px 12px;
+  border-radius: 8px;
+  text-align: left;
+  transition: ease 0.2s all;
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.sidemenu-button:hover {
+  background-color: #212121;
+}
+
+/* Botão selecionado atualmente */
+.sidemenu-button.active {
+  background-color: #212121;
+}
+
+/* Espaçamento do ícone */
+.sidemenu-button span {
+  margin-right: 12px;
+  font-size: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Bolinha do Perfil lá embaixo */
+.profile-icon {
+  background-color: #555;
+  border-radius: 50%;
+  width: 28px;
+  height: 28px;
+  font-size: 12px !important;
+  color: white;
+  margin-right: 12px;
+}
+
+/* Pequena linha separadora */
+.divider {
+  height: 1px;
+  background-color: rgba(255, 255, 255, 0.1);
+  margin: 12px 0;
+}
+
+/* Título de seções como 'Projetos' */
+.section-title {
+  font-size: 12px;
+  color: #888;
+  padding: 0 12px;
+  margin-bottom: 6px;
+  font-weight: 600;
+}

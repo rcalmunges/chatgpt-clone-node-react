@@ -1,0 +1,95 @@
+/* Container principal de toda a aplicação */
+.App {
+  display: flex;
+  height: 100vh;
+  width: 100vw;
+  color: white;
+  background-color: #282c34;
+  overflow: hidden;
+}
+
+.App-logo {
+  height: 40vmin;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 20s linear;
+  }
+}
+
+.App-header {
+  background-color: #282c34;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
+}
+
+.App-link {
+  color: #61dafb;
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* --- chat css (Área do Chat) --- */
+
+.chatbox {
+  flex: 1;
+  background-color: #212121;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+/* Container onde ficam todas as mensagens enviadas e recebidas */
+
+.chat-log {
+  text-align: left;
+  white-space: pre-wrap;
+  flex: 1;
+  overflow-y: auto;
+}
+
+/* Container da caixa de digitar, fica no fundo da área de chat */
+.chat-input-holder {
+  padding: 24px;
+}
+
+/* Ajusta o formulário de envio para que o campo de texto acompanhe sua largura */
+
+.chat-input-holder form {
+  max-width: 768px;
+  margin: 0 auto;
+  width: 100%;
+  display: flex;
+}
+
+/* O campo de texto real onde o usuário digita a pergunta (input/textarea) */
+.chat-input-textarea {
+  background-color: #2f2f2f;
+  color: white;
+  font-size: 16px;
+  width: 100%;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 26px;
+  padding: 14px 20px;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+  outline: none;
+  margin: 12px 0;
+  resize: none;
+  line-height: 24px;
+}
+

@@ -1,0 +1,62 @@
+/* Container de cada linha de mensagem (toda a extensão da tela horizontalmente) */
+.chat-message {
+  padding: 24px;
+  /* Espaço interno para que a mensagem "respire" (cima, baixo, lados) */
+}
+
+/* Fundo diferenciado para as mensagens do ChatGPT (cinza mais claro que o fundo normal) */
+.chat-message.chatgpt {
+  background-color: #444654;
+}
+
+/* Parte centralizada da mensagem, onde fica a foto (avatar) e o texto lado a lado */
+.chat-message-center {
+  display: flex;
+  /* Organiza a foto (avatar) e o bloco de texto horizontalmente da esquerda para a direita */
+  max-width: 768px;
+  /* Largura máxima do conteúdo, parecido com o limite visual do ChatGPT original */
+  margin-left: auto;
+  /* Empurra o conteúdo para o meio dividindo o espaço vazio da tela na esquerda */
+  margin-right: auto;
+  /* Empurra o conteúdo para o meio dividindo o espaço vazio da tela na direita */
+}
+
+/* Caixinha onde vai a foto (Avatar) */
+.avatar {
+  width: 30px;
+  /* Determina a largura fixa para a caixinha evitando que imagens deformem a base */
+  min-width: 30px;
+  /* Determina largura do quadrado da foto */
+  height: 30px;
+  /* Determina altura do quadrado da foto */
+  background-color: #5436da;
+  /* Cor azul/roxa de fundo sendo do usuário */
+  border-radius: 2px;
+  /* Deixa os pontas levemente arredondadas */
+  display: flex;
+  /* Permite centralizar o desenho interno com perfeição */
+  align-items: center;
+  /* Centraliza verticalmente o ícone SVG dentro da caixinha */
+  justify-content: center;
+  /* Centraliza horizontalmente o ícone SVG */
+}
+
+/* Quando o avatar for o do robô (GPT), muda apenas a cor */
+.avatar.gpt {
+  background-color: #10a37f;
+  /* Cor verde clássica usada pela OpenAI */
+}
+
+/* O texto da conversa em si */
+.message {
+  padding-left: 24px;
+  /* Cria uma distância confortável entre a foto (avatar) e onde o texto começa */
+  padding-right: 24px;
+  /* Mesma borda na direita pra dar margem de leitura */
+  flex: 1;
+  /* O bloco de texto estica ocupando todo o resto do espaço nessa linha centralizada */
+  line-height: 1.5;
+  /* Aumentar um pouco as quebras de linha torna textos muito compridos fáceis de ler */
+  word-wrap: break-word;
+  /* Se alguém digitar uma palavra gigante tudojunto, o css força quebrar para a linha debaixo */
+}
